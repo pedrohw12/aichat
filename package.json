@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@langchain/anthropic": "^0.3.26",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/typeorm": "^11.0.0",
+    "@types/pg": "^8.15.5",
+    "class-validator": "^0.14.2",
+    "langchain": "^0.3.31",
+    "pg": "^8.16.3",
+    "typeorm": "^0.3.26"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.0.0"
+  }
+}
